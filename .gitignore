@@ -1,10 +1,19 @@
+
 # Dependencies
 node_modules/
-package-lock.json
 
-# Environment variables
+# Keep package lock files tracked
+# package-lock.json
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 *.env
+secrets.yaml
+secrets.yml
+*.pem
+*.key
 
 # Logs
 *.log
@@ -28,6 +37,13 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+*.swo
+
+# Build artifacts
+dist/
+build/
+coverage/
+
 *.swo
 
 # Build artifacts
